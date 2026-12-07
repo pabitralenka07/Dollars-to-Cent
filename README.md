@@ -8,8 +8,7 @@
 [![GUI](https://img.shields.io/badge/GUI-Tkinter%20(Stdlib)-0F766E)](#%EF%B8%8F-tech-stack)
 [![Dependencies](https://img.shields.io/badge/Dependencies-Zero-16A34A)](#%EF%B8%8F-getting-started)
 [![Tests](https://img.shields.io/badge/Tests-18%20Passing-22C55E)](#-testing)
-[![License](https://img.shields.io/badge/License-TODO-lightgrey)](#-license)
-<!-- TODO: Replace License badge with your chosen license (e.g., MIT) and add a GitHub Actions CI badge if you set up workflows -->
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 </div>
 
@@ -82,6 +81,7 @@ Many beginner currency converters multiply floating-point numbers directly (`0.2
 ```text
 Dollars-to-Cent/
 ├── main.py                        # Top-level entry point that launches the GUI
+├── LICENSE                        # MIT License
 ├── README.md                      # Project documentation
 ├── docs/                          # Documentation assets
 │   └── screenshots/
@@ -236,7 +236,7 @@ Please run `python3 -m unittest discover -s tests -v` before opening a PR.
 
 ## 📄 License
 
-> **TODO:** Choose a license (e.g., [MIT](https://choosealicense.com/licenses/mit/)) and add a `LICENSE` file to the project root, then update this section and the license badge at the top.
+Distributed under the **MIT License**. See [`LICENSE`](LICENSE) for full details.
 
 ---
 
