@@ -202,14 +202,6 @@ print(change.change_dollars)  # Decimal('1.58')
 
 ---
 
-## 🗺️ Roadmap
-
-- [ ] Add dark/light theme toggle in the Tkinter UI
-- [ ] Support additional currencies (EUR, GBP, CAD, INR)
-- [ ] Persist till inventory counts between sessions
-- [ ] Package standalone executables (e.g., macOS `.app` / Windows `.exe`)
-- [ ] Add GitHub Actions workflow to run `unittest` on push
-
 ---
 
 ## 🤝 Contributing
@@ -243,5 +235,3 @@ Distributed under the **MIT License**. See [`LICENSE`](LICENSE) for full details
 ## 👤 Author / Contact & Acknowledgments
 
 - **Author:** Pabitra Lenka (`@pabitralenka07`) — [GitHub Profile](https://github.com/pabitralenka07)
-- **Contact:** *TODO: Add your preferred email or social links (e.g., LinkedIn / X)*
-- **Acknowledgments:** Inspired by the beginner **Dollars To Cents** programming challenge and built to demonstrate clean, framework-free Python architecture.
